@@ -1,3 +1,4 @@
-# Fiz uma Atualização no projeto feito pois solicitei ajudar do Copilot IA
+# Fiz uma Atualização no projeto, feito com a ajuda do Copilot IA
 # Readme pronto é já finalizado 
 # sem mas comentários 
+##############################################################
