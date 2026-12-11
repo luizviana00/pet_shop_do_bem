@@ -1,6 +1,4 @@
-<style>
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-</style>
 
 * {
     margin: 0;
@@ -56,13 +54,13 @@ font-size: 2rem;
 }
 
 #banner {
-    max-width: 767px;
+    width: 100%;
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     color: white;
-    background: url url('/images/banner.jpg') no-repeat center/cover;
+    background: url('(Site-PetShop-Bem-Humorado)/banner.jpg') no-repeat center/cover;
 
 }
 
@@ -86,8 +84,8 @@ font-size: 2rem;
 #clients {
     width: 100%;
     background: #FFB612;
-    color:white);
-    padding: 40%;
+    color: white;
+    padding: 40px;
 
 }
 
@@ -103,9 +101,16 @@ font-size: 2rem;
 .clients-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    justify-items: 12px;
+    justify-items: center;
+    gap: 12px;
     padding: 12px;
     
+}
+
+.client {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
 }
 
 #products {
@@ -173,11 +178,11 @@ font-size: 2rem;
     align-items: center;
 }
 
-.services {
-    width:625px ;
+.services-container .girafas {
+    width: 625px;
 }
 
-.services .service-item {
+.services-container .item {
     display: flex;
     padding: 12px;
     margin: 15px 0;
@@ -191,7 +196,7 @@ font-size: 2rem;
     padding: 40px;
 }
 
-.hadtext {
+.headtext {
     font-size: 2.2rem;
     text-transform: uppercase;
     font-weight: bold;
@@ -226,12 +231,12 @@ font-size: 2rem;
 }
  /* INICIO DOS PHOTOS - GALERIA DE FOTOS - 6 FOTOS */
 
- #photos {
-    height: 90%;
+#photos {
+    min-height: 90%;
     margin: auto;
     padding: 10px;
     background: #FFB612;
-    color: white    
+    color: white;
 }
 
 .headtext {
@@ -250,7 +255,7 @@ font-size: 2rem;
     justify-items: center;
 }    
 
-.photos-image {
+.photos-imagem {
     display: inline-block;
     width: 535px;
     height: 355px;
